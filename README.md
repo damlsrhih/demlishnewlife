@@ -8,7 +8,7 @@
 
 ## 下载和运行
 
-**[下载脚本内核 4.17（ZIP）](https://raw.githubusercontent.com/damlsrhih/demlishnewlife/main/earl-core.zip)**　9,275,053 字节。包含 Python 源码、2,610 个事件登记项、历史人物文字资料和示例脚本。首次运行会在本机生成只读人物索引。
+**[下载脚本内核 4.17.1（ZIP）](https://raw.githubusercontent.com/damlsrhih/demlishnewlife/main/earl-core.zip)**　9,276,512 字节。包含 Python 源码、2,610 个事件登记项、历史人物文字资料和示例脚本。首次运行会在本机生成只读人物索引。
 
 完整解压，进入 `earl-core` 文件夹。需要带 sqlite3 的 Python 3.11 或更新版本，只用标准库。Windows 可以双击 `play.cmd`。在终端也能用以下命令。
 
@@ -28,14 +28,16 @@ python -B -X utf8 play.py --data-dir trial --pipe
 python -B -X utf8 play.py --simulate 105 --until 25
 ```
 
-- 第一条逐行执行随附的示例，使用 trial 目录并写第一格存档。请指定自己的空目录。
+- 第一条逐行执行随附的示例，使用 trial 目录并写第一格存档。请指定自己的空目录。示例首行检查进度，在非空存档上会停止。
 - 第二条让其他程序逐行发送 JSON，先发 `{"cmd":"state"}`。一次回一行，写入可附上刚读到的 revision。当前可用选择见 game.choices。
 - 第三条从八岁模拟到二十五岁，使用种子 105，不动刚才的进度。省略停止年龄可运行到寿终。
 - Python 调用方式、存读档、提取当前记忆、查验日志和错误处理见压缩包里的 README.md。完整游戏中的浏览器专属面板和在线续写不在此入口内。
 
 </details>
 
-ZIP 的 SHA-256　`2170cc2efd8ab09c875341068e565044f305dbf84c0f51e3bd042e4f4e80a8e2`
+ZIP 的 SHA-256　`bf7c535f14d04cda73c606538e9b2c93302149c34dfaa1f89d94257c712f471a`
+
+4.17.1 修订了铁路试算、童年口信和纸船命名。请使用此版或更新版。
 
 **[开发待办](TODO.md)** 按优先级列出已复现的问题、计划中的玩法和验收条件。本页记录已发布的版本。
 
